@@ -1,10 +1,10 @@
 Bem-vindo à Wiki do projeto de Ambientes de Desenvolvimento Colaborativo.
 
 Objetivo
-Este projeto consiste numa aplicação em Python para gestão de bilheteira, permitindo o registo de utilizadores, autenticação segura e futuramente a compra de bilhetes online.
+Este projeto consiste numa aplicação em Python para gestão de Eventos, permitindo o registro de utilizadores, autenticação segura e futuramente outras possibilidades.
 
 Tecnologias Utilizadas
-Linguagem: Python 3.x
+Linguagem: Python 3.14.4
 
 Persistência: JSON (armazenamento de dados local)
 
