@@ -21,5 +21,6 @@ Siga estes passos no seu terminal:
    cd LESTI2026-projeto1
 
 3. Como executar 
+   ```bash
    python main.py
   
