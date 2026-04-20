@@ -1,23 +1,25 @@
-# a sintaze básica do Markdown
+# Guia de Execução
 
-Acima está um exemplo de um cabeçalho de nível 1.
-Não esquecer o espa~ço depois do sinal #
+Bem-vindo ao sistema de gestão de eventos **LESTI2026**. Este guia descreve os passos necessários para configurar e correr o projeto no seu ambiente local.
 
-Está linha está separada con uma linha em branco, o que quer dizer que é um novo parágrafo.
+## 1. Pré-requisitos
 
-## Listas
+Antes de começar, certifique-se de que tem o seguinte instalado:
+* **Python 3.10 ou superior** (O projeto foi desenvolvido na versão 3.12).
+* **Git** (Para clonar o repositório).
 
-podem ser _bullet list_ ou listas ordenadas 
+## 2. Instalação
 
-### Listas ordenadas 
+Siga estes passos no seu terminal:
 
-1. primeiro elemento
-2. inseri este aqui
-2. segundo elemento
-3. terceiro elemento
+1. **Clonar o Repositório:**
+   ```bash
+   git clone [https://github.com/](https://github.com/)[SEU-UTILIZADOR]/LESTI2026-projeto1.git
 
-outro exemplo: 
+2. Entrar na Pasta:
+   ```bash
+   cd LESTI2026-projeto1
 
-7. item 7
-7. item 7
-7. item 7
+3. Como executar 
+   python main.py
+  
